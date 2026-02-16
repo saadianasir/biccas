@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <style>
+       button {
+        background-color: blue;
+        transition:all 0.3s ease;
+    }
+    button:hover {
+        background-color: green;
+        color: white;
+        transform: scale(1.1);
+    }
+    .box {
+    position: relative;
+        transition: transform 0.3s ease;
+        left: 0px;
+    }  
+    .box:hover {
+        transform: translateX(20px);
+        
+    }
+
+    </style>
+</head>
+<body>
+     <!-- function arguments , paramerters -->
+      <button>
+        Click Me
+      </button>
+      <div class="box"><h3>hello</h3></div>
+      <!-- <div class="woff">me</div>        -->
+      <!-- woff is a tag which is used when the client wants to download a font from the server to the browser. -->
+
+</body>
+</html>
